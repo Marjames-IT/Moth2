@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 3rd Monthsary ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="hearts"></div>
+   
+<nav class="navbar">
+    <div class="logo">♡ Our Love Story</div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#memories">Memories</a>
+        <a href="#letter">Love Letter</a>
+        <a href="#future">Our Future</a>
+    </div>
+
+    <!-- DARK MODE BUTTON -->
+    <button id="themeToggle" class="theme-toggle">
+        🌙 Dark Mode
+    </button>
+
+</nav>
+
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page hero">
+        <div class="hero-content">
+            <p class="small-title">A SPECIAL DAY FOR US</p>
+            <h1>Happy 3rd Monthsary!</h1>
+            <h2>My Dearest Nicalena Jean 💗</h2>
+
+            <div class="main-photo">
+                <img src="images/1.png" alt="Our special moment">
+                <span class="photo-heart">♥</span>
+            </div>
+
+            <p class="intro">
+                Three months of love, happiness, memories,
+                and countless reasons to smile.
+                I'm so lucky to have you in my life.
+            </p>
+
+            <a href="#letter" class="love-button">
+                Open My Love Letter 💌
+            </a>
+
+            <p class="bottom-text">Forever starts with us. ♡</p>
+        </div>
+    </section>
+
+    <!-- MEMORIES PAGE -->
+   
+<!-- INTERACTIVE MEMORIES GALLERY -->
+<section id="memories" class="page memories">
+
+    <div class="section-heading">
+        <p>EVERY MOMENT MATTERS</p>
+        <h1>Our Beautiful Memories 📸</h1>
+        <span>Click a picture to see it closer, my bby. ❤️</span>
+    </div>
+
+    <div class="gallery">
+
+        <div class="memory-card" onclick="openGallery(0)">
+            <img src="images/6.png" alt="Our first memory">
+            <h3>My Favorite Person ❤️</h3>
+            <p>Every moment with you is special.</p>
+        </div>
+
+        <div class="memory-card" onclick="openGallery(1)">
+            <img src="images/4.png" alt="Our second memory">
+            <h3>Our Happy Moments 🌷</h3>
+            <p>Your smile makes everything better.</p>
+        </div>
+
+        <div class="memory-card" onclick="openGallery(2)">
+            <img src="images/3.png" alt="Our third memory">
+            <h3>Just You and Me 💗</h3>
+            <p>More memories are waiting for us.</p>
+        </div>
+
+    </div>
+
+    <div class="memory-note">
+        "I don't need perfect moments. I just need moments with you."
+    </div>
+
+    <!-- IMAGE POPUP -->
+    <div id="lightbox" class="lightbox">
+
+        <button class="close-btn" onclick="closeGallery()">×</button>
+
+        <button class="gallery-btn prev"
+            onclick="changeImage(-1)">❮</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Our memory">
+
+            <h2 id="lightbox-title"></h2>
+            <p id="lightbox-caption"></p>
+
+            <span id="image-counter"></span>
+        </div>
+
+        <button class="gallery-btn next"
+            onclick="changeImage(1)">❯</button>
+
+    </div>
+
+</section>
+
+
+    <!-- LOVE LETTER PAGE -->
+    <section id="letter" class="page letter">
+        <div class="letter-paper">
+            <div class="envelope-icon">💌</div>
+
+            <p class="letter-date">OUR SPECIAL DAY</p>
+            <h1>My Dearest Bby Cale,</h1>
+
+            <div class="letter-body">
+                <p>
+                    Happy 3rd Monthsary, mydarling! ❤️
+                </p>
+
+                <p>
+                    I don't know where to begin because there
+                    are so many things I want to tell you.
+                    First, I want to thank you for coming into
+                    my life and making my ordinary days feel
+                    better.
+                </p>
+
+                <p>
+                    These three months may seem short to other
+                    people, but every moment with you means
+                    so much to me. Your smile makes my day
+                    brighter, your presence gives me comfort,
+                    and your love makes me feel special.
+                </p>
+
+                <p>
+                    I know we are not perfect. We might have
+                    misunderstandings, difficult days, and
+                    challenges along the way. But I want you
+                    to know that I am willing to understand,
+                    listen, grow, and choose you every single day.
+                </p>
+
+                <p>
+                    Iloveyouuu, and I'm grateful to have you
+                    in my life. Thank you for being my happiness,
+                    my comfort, and my favorite person.
+                </p>
+
+                <p>
+                    I hope we continue creating beautiful
+                    memories together.
+                </p>
+            </div>
+
+            <h2>With all my love,</h2>
+            <h1 class="signature">Carl James L. Maraon ❤️</h1>
+            <p class="forever">Yours Forever ♡</p>
+        </div>
+    </section>
+
+    <!-- FUTURE MESSAGE PAGE -->
+    <section id="future" class="page future">
+        <div class="future-content">
+            <p class="small-title">A PROMISE FOR TOMORROW</p>
+            <h1>Our Future Together 🌙</h1>
+
+            <div class="future-photo">
+                <img src="images/5.png" alt="Our future together">
+            </div>
+
+            <div class="future-card">
+                <h2>To My Future Baniknik,</h2>
+
+                <p>
+                    I don't know exactly what the future holds
+                    for us, but one thing I know is that I want
+                    you to be part of it.
+                </p>
+
+                <p>
+                    I want to experience more adventures with you,
+                    celebrate more anniversaries, travel to
+                    beautiful places, achieve our dreams, and
+                    build a life filled with love and understanding.
+                </p>
+
+                <p>
+                    I promise to keep learning how to love you
+                    better, to support your dreams, and to stay
+                    beside you through happy and difficult days.
+                </p>
+
+                <p>
+                    Someday, I hope we can look back at these
+                    three months and smile at how far we've come.
+                    I want more birthdays, more monthsaries,
+                    more pictures, more hugs, and more years with you.
+                </p>
+
+                <h2>My wish is simple:</h2>
+                <h1 class="future-promise">
+                    I want my future with you calee. ❤️
+                </h1>
+
+                <p class="signature">Forever yours, Carl 💗</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Made with endless love by Carl James ❤️
+        <p>Happy 3rd Monthsary, Bby Cale!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
